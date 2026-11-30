@@ -1,0 +1,211 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww29700\viewh18640\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 1)\
+\uc0\u1072 ) \u1052 \u1077 \u1090 \u1086 \u1076  \u1076 \u1086 \u1083 \u1078 \u1077 \u1085  \u1087 \u1088 \u1080 \u1085 \u1080 \u1084 \u1072 \u1090 \u1100  \u1076 \u1074 \u1072  \u1087 \u1072 \u1088 \u1072 \u1084 \u1077 \u1090 \u1088 \u1072  int \u1080  \u1074 \u1086 \u1079 \u1074 \u1088 \u1072 \u1097 \u1072 \u1090 \u1100  void.\
+\
+void ShowScore(int oldScore, int newScore)\
+\
+\uc0\u1073 ) ?.Invoke \u1074 \u1099 \u1079 \u1099 \u1074 \u1072 \u1077 \u1090  \u1076 \u1077 \u1083 \u1077 \u1075 \u1072 \u1090 , \u1090 \u1086 \u1083 \u1100 \u1082 \u1086  \u1077 \u1089 \u1083 \u1080  \u1086 \u1085  \u1085 \u1077  \u1088 \u1072 \u1074 \u1077 \u1085  null.\
+\uc0\u1045 \u1089 \u1083 \u1080  \u1091 \u1073 \u1088 \u1072 \u1090 \u1100  ? \u1080  \u1074 \u1099 \u1079 \u1074 \u1072 \u1090 \u1100  \u1087 \u1091 \u1089 \u1090 \u1086 \u1081  \u1076 \u1077 \u1083 \u1077 \u1075 \u1072 \u1090 , \u1074 \u1086 \u1079 \u1085 \u1080 \u1082 \u1085 \u1077 \u1090  NullReferenceException.\
+\
+\uc0\u1074 ) \u1055 \u1091 \u1073 \u1083 \u1080 \u1095 \u1085 \u1086 \u1077  \u1087 \u1086 \u1083 \u1077  \u1087 \u1086 \u1079 \u1074 \u1086 \u1083 \u1103 \u1077 \u1090  \u1089 \u1085 \u1072 \u1088 \u1091 \u1078 \u1080  \u1074 \u1099 \u1079 \u1099 \u1074 \u1072 \u1090 \u1100  \u1076 \u1077 \u1083 \u1077 \u1075 \u1072 \u1090  \u1080  \u1079 \u1072 \u1084 \u1077 \u1085 \u1103 \u1090 \u1100  \u1074 \u1089 \u1077  \u1087 \u1086 \u1076 \u1087 \u1080 \u1089 \u1082 \u1080 .\
+\uc0\u1050 \u1083 \u1102 \u1095 \u1077 \u1074 \u1086 \u1077  \u1089 \u1083 \u1086 \u1074 \u1086  event \u1088 \u1072 \u1079 \u1088 \u1077 \u1096 \u1072 \u1077 \u1090  \u1089 \u1085 \u1072 \u1088 \u1091 \u1078 \u1080  \u1090 \u1086 \u1083 \u1100 \u1082 \u1086  \u1087 \u1086 \u1076 \u1087 \u1080 \u1089 \u1099 \u1074 \u1072 \u1090 \u1100 \u1089 \u1103  \u1080  \u1086 \u1090 \u1087 \u1080 \u1089 \u1099 \u1074 \u1072 \u1090 \u1100 \u1089 \u1103 .\
+\uc0\u1042 \u1099 \u1079 \u1099 \u1074 \u1072 \u1090 \u1100  \u1089 \u1086 \u1073 \u1099 \u1090 \u1080 \u1077  \u1084 \u1086 \u1078 \u1085 \u1086  \u1074 \u1085 \u1091 \u1090 \u1088 \u1080  \u1082 \u1083 \u1072 \u1089 \u1089 \u1072 , \u1074  \u1082 \u1086 \u1090 \u1086 \u1088 \u1086 \u1084  \u1086 \u1085 \u1086  \u1086 \u1073 \u1098 \u1103 \u1074 \u1083 \u1077 \u1085 \u1086 .\
+\
+2)\
+Action<string> notifyPlayer;\
+Func<int, float, int> calculateDamage;\
+Predicate<Enemy> isEnemyAlive;\
+\
+Action \uc0\u1087 \u1086 \u1076 \u1093 \u1086 \u1076 \u1080 \u1090  \u1076 \u1083 \u1103  \u1084 \u1077 \u1090 \u1086 \u1076 \u1072  \u1073 \u1077 \u1079  \u1074 \u1086 \u1079 \u1074 \u1088 \u1072 \u1097 \u1072 \u1077 \u1084 \u1086 \u1075 \u1086  \u1079 \u1085 \u1072 \u1095 \u1077 \u1085 \u1080 \u1103 .\
+Func \uc0\u1087 \u1088 \u1080 \u1085 \u1080 \u1084 \u1072 \u1077 \u1090  \u1087 \u1072 \u1088 \u1072 \u1084 \u1077 \u1090 \u1088 \u1099  \u1080  \u1074 \u1086 \u1079 \u1074 \u1088 \u1072 \u1097 \u1072 \u1077 \u1090  \u1088 \u1077 \u1079 \u1091 \u1083 \u1100 \u1090 \u1072 \u1090 . \u1055 \u1086 \u1089 \u1083 \u1077 \u1076 \u1085 \u1080 \u1081  \u1090 \u1080 \u1087  \'97 \u1090 \u1080 \u1087  \u1088 \u1077 \u1079 \u1091 \u1083 \u1100 \u1090 \u1072 \u1090 \u1072 .\
+Predicate \uc0\u1087 \u1088 \u1080 \u1085 \u1080 \u1084 \u1072 \u1077 \u1090  \u1086 \u1076 \u1080 \u1085  \u1087 \u1072 \u1088 \u1072 \u1084 \u1077 \u1090 \u1088  \u1080  \u1074 \u1086 \u1079 \u1074 \u1088 \u1072 \u1097 \u1072 \u1077 \u1090  bool.\
+\
+3)\
+\uc0\u1072 )\
+\uc0\u1051 \u1086 \u1075 : \u1087 \u1086 \u1076 \u1086 \u1073 \u1088 \u1072 \u1085  \u1052 \u1077 \u1095 \
+\uc0\u1047 \u1074 \u1091 \u1082 : \u1087 \u1086 \u1076 \u1086 \u1073 \u1088 \u1072 \u1085 \u1080 \u1077  \u1052 \u1077 \u1095 \
+\
+\uc0\u1073 ) onItemPicked \u1089 \u1090 \u1072 \u1085 \u1077 \u1090  \u1088 \u1072 \u1074 \u1077 \u1085  null, \u1087 \u1086 \u1090 \u1086 \u1084 \u1091  \u1095 \u1090 \u1086  \u1074 \u1089 \u1077  \u1086 \u1073 \u1088 \u1072 \u1073 \u1086 \u1090 \u1095 \u1080 \u1082 \u1080  \u1086 \u1090 \u1087 \u1080 \u1089 \u1072 \u1085 \u1099 .\
+\
+\uc0\u1074 ) \u1044 \u1072 , \u1077 \u1089 \u1083 \u1080  \u1089 \u1086 \u1093 \u1088 \u1072 \u1085 \u1080 \u1090 \u1100  \u1083 \u1103 \u1084 \u1073 \u1076 \u1091  \u1074  \u1087 \u1077 \u1088 \u1077 \u1084 \u1077 \u1085 \u1085 \u1091 \u1102  \u1080  \u1080 \u1089 \u1087 \u1086 \u1083 \u1100 \u1079 \u1086 \u1074 \u1072 \u1090 \u1100  \u1077 \u1105  \u1076 \u1083 \u1103  \u1086 \u1090 \u1087 \u1080 \u1089 \u1082 \u1080 .\
+\uc0\u1055 \u1086 \u1074 \u1090 \u1086 \u1088 \u1085 \u1086  \u1085 \u1072 \u1087 \u1080 \u1089 \u1072 \u1085 \u1085 \u1072 \u1103  \u1083 \u1103 \u1084 \u1073 \u1076 \u1072  \u1073 \u1091 \u1076 \u1077 \u1090  \u1076 \u1088 \u1091 \u1075 \u1080 \u1084  \u1086 \u1073 \u1088 \u1072 \u1073 \u1086 \u1090 \u1095 \u1080 \u1082 \u1086 \u1084 .\
+\
+4)\
+using System;\
+\
+class Program\
+\{\
+    static void Main()\
+    \{\
+        GameTimer timer = new GameTimer(3);\
+        timer.TimeUp += ShowMessage;\
+\
+        timer.Tick();\
+        timer.Tick();\
+        timer.Tick();\
+    \}\
+\
+    static void ShowMessage()\
+    \{\
+        Console.WriteLine("\uc0\u1042 \u1088 \u1077 \u1084 \u1103  \u1074 \u1099 \u1096 \u1083 \u1086 !");\
+    \}\
+\}\
+\
+public class GameTimer\
+\{\
+    private int seconds;\
+\
+    public event Action? TimeUp;\
+\
+    public GameTimer(int seconds)\
+    \{\
+        this.seconds = seconds;\
+    \}\
+\
+    public void Tick()\
+    \{\
+        if (seconds <= 0)\
+        \{\
+            return;\
+        \}\
+\
+        seconds--;\
+\
+        if (seconds == 0)\
+        \{\
+            TimeUp?.Invoke();\
+        \}\
+    \}\
+\}\
+\
+5)\
+using System;\
+\
+class Program\
+\{\
+    static void Main()\
+    \{\
+        Weapon weapon = new Weapon();\
+\
+        weapon.DamageModifier = dmg => dmg * 2;\
+        Console.WriteLine(weapon.Attack(10));\
+\
+        weapon.DamageModifier = dmg => dmg + 5;\
+        Console.WriteLine(weapon.Attack(10));\
+    \}\
+\}\
+\
+public class Weapon\
+\{\
+    public Func<int, int>? DamageModifier;\
+\
+    public int Attack(int baseDamage)\
+    \{\
+        if (DamageModifier != null)\
+        \{\
+            return DamageModifier(baseDamage);\
+        \}\
+\
+        return baseDamage;\
+    \}\
+\}\
+\
+6)\
+using System;\
+\
+class Program\
+\{\
+    static void Main()\
+    \{\
+        Monster monster = new Monster("\uc0\u1043 \u1086 \u1073 \u1083 \u1080 \u1085 ", 30);\
+\
+        monster.Died += ShowLog;\
+        monster.Died += GiveExperience;\
+\
+        monster.TakeDamage(15);\
+        monster.TakeDamage(20);\
+    \}\
+\
+    static void ShowLog(string name)\
+    \{\
+        Console.WriteLine($"[\uc0\u1051 \u1086 \u1075 ] \u1052 \u1086 \u1085 \u1089 \u1090 \u1088  \{name\} \u1091 \u1073 \u1080 \u1090 ");\
+    \}\
+\
+    static void GiveExperience(string name)\
+    \{\
+        Console.WriteLine($"[\uc0\u1054 \u1087 \u1099 \u1090 ] +50 \u1079 \u1072  \{name\}");\
+    \}\
+\}\
+\
+public class Monster\
+\{\
+    public string Name;\
+    public int HP;\
+\
+    public event Action<string>? Died;\
+\
+    public Monster(string name, int hp)\
+    \{\
+        Name = name;\
+        HP = hp;\
+    \}\
+\
+    public void TakeDamage(int damage)\
+    \{\
+        if (HP <= 0)\
+        \{\
+            return;\
+        \}\
+\
+        HP = Math.Max(0, HP - damage);\
+\
+        if (HP == 0)\
+        \{\
+            Died?.Invoke(Name);\
+        \}\
+    \}\
+\}\
+\
+7)\
+using System;\
+using System.Collections.Generic;\
+\
+class Program\
+\{\
+    static void Main()\
+    \{\
+        List<int> numbers = new List<int>\
+        \{\
+            1, 2, 3, 4, 5, 6, 7, 8, 9, 10\
+        \};\
+\
+        List<int> even = Filter(numbers, number => number % 2 == 0);\
+        List<int> greaterThanFive = Filter(numbers, number => number > 5);\
+\
+        Console.WriteLine(string.Join(", ", even));\
+        Console.WriteLine(string.Join(", ", greaterThanFive));\
+    \}\
+\
+    static List<int> Filter(List<int> numbers, Predicate<int> condition)\
+    \{\
+        List<int> result = new List<int>();\
+\
+        foreach (int number in numbers)\
+        \{\
+            if (condition(number))\
+            \{\
+                result.Add(number);\
+            \}\
+        \}\
+\
+        return result;\
+    \}\
+\}\
+\
+}
